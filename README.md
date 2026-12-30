@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**meOumaima/meOumaima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Oumaima! 👋
 
-Here are some ideas to get you started:
+Computer Science Graduate | Master's Student in Big Data Analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in Artificial Intelligence, Machine Learning,
+Data Analytics, and Software Engineering.
+
+### 🎓 Education
+- Master's in Big Data Analytics – Al Akhawayn University
+- Bachelor's in Computer Science – Al Akhawayn University
+
+### 💻 Areas of Interest
+- Machine Learning & Deep Learning
+- Natural Language Processing
+- Data Analytics & Business Intelligence
+- Backend Development
+
+### 🚀 Featured Projects
+- [Warsh Quranic Speech Recognition](https://github.com/meOumaima/Oumaima-Rtal-CNN-Final-Project)
+- [IMDB Sentiment Analysis](https://github.com/meOumaima/IMDB-Sentiment-Analysis-Assignment2)
+
+### 🛠 Technologies
+Python | SQL | TypeScript | PostgreSQL |
+Power BI | Fastify | Prisma | Zod
+
+### 📫 Contact
+- Email: oumaimartal@gmail.com
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/oumaima-rtal)
