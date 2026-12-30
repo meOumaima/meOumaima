@@ -26,4 +26,4 @@ Power BI | Fastify | Prisma | Zod
 
 ### 📫 Contact
 - Email: oumaimartal@gmail.com
-- LinkedIn: [My LinkedIn Profile]([https://www.linkedin.com/in/oumaima-rtal](https://www.linkedin.com/in/oumaima-rtal-9b36a2278/))
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/oumaima-rtal-9b36a2278/)
